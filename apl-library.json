@@ -1,0 +1,20 @@
+{
+  "name": "robotstatuschecker",
+  "package": "robotstatuschecker",
+  "version": "1.0.0",
+  "title": "مكتبة robotstatuschecker للغة APL",
+  "description": "مكتبة robotstatuschecker للغة APL. كلمات عربية للغة APL تلف حزمة robotstatuschecker.",
+  "entry": "robotstatuschecker_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "robotstatuschecker"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "robotstatuschecker"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-robotstatuschecker"
+}
